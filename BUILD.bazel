@@ -32,7 +32,7 @@ filegroup(
 )
 
 # mgk_64_k61
-load("//kernel_device_modules-6.1:kernel/kleaf/mgk_64_k61.bzl",
+load(":kernel/kleaf/mgk_64_k61.bzl",
      "mgk_64_k61_defconfig",
      "mgk_64_k61_kleaf_modules",
      "mgk_64_k61_kleaf_eng_modules",
